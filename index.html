@@ -37,9 +37,9 @@
         <script src="js/labelgun.min.js"></script>
         <script src="js/labels.js"></script>
         <script src="js/leaflet.photon.js"></script>
-        <script src="data/_1.js"></script>
-        <script src="data/_2.js"></script>
-        <script src="data/_2605291_3.js"></script>
+        <script src="data/LY_YU_area_2.js"></script>
+        <script src="data/LY_monitoring_area_3.js"></script>
+        <script src="data/LY_misson_csv2605291_4.js"></script>
         <script>
         var highlightLayer;
         function highlightFeature(e) {
@@ -130,10 +130,23 @@
         var bounds_group = new L.featureGroup([]);
         function setBounds() {
         }
-        map.createPane('pane_GoogleHybrid_0');
-        map.getPane('pane_GoogleHybrid_0').style.zIndex = 400;
-        var layer_GoogleHybrid_0 = L.tileLayer('https://mt1.google.com/vt/lyrs=y&x={x}&y={y}&z={z}', {
-            pane: 'pane_GoogleHybrid_0',
+        map.createPane('pane_OSMStandard_0');
+        map.getPane('pane_OSMStandard_0').style.zIndex = 400;
+        var layer_OSMStandard_0 = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            pane: 'pane_OSMStandard_0',
+            opacity: 1.0,
+            attribution: '<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors, CC-BY-SA</a>',
+            minZoom: 1,
+            maxZoom: 28,
+            minNativeZoom: 0,
+            maxNativeZoom: 19
+        });
+        layer_OSMStandard_0;
+        map.addLayer(layer_OSMStandard_0);
+        map.createPane('pane_GoogleHybrid_1');
+        map.getPane('pane_GoogleHybrid_1').style.zIndex = 401;
+        var layer_GoogleHybrid_1 = L.tileLayer('https://mt1.google.com/vt/lyrs=y&x={x}&y={y}&z={z}', {
+            pane: 'pane_GoogleHybrid_1',
             opacity: 1.0,
             attribution: '<a href="https://www.google.at/permissions/geoguidelines/attr-guide.html">Map data ©2015 Google</a>',
             minZoom: 1,
@@ -141,9 +154,9 @@
             minNativeZoom: 0,
             maxNativeZoom: 20
         });
-        layer_GoogleHybrid_0;
-        map.addLayer(layer_GoogleHybrid_0);
-        function pop__1(feature, layer) {
+        layer_GoogleHybrid_1;
+        map.addLayer(layer_GoogleHybrid_1);
+        function pop_LY_YU_area_2(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -175,9 +188,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style__1_0() {
+        function style_LY_YU_area_2_0() {
             return {
-                pane: 'pane__1',
+                pane: 'pane_LY_YU_area_2',
                 opacity: 1,
                 color: 'rgba(71,92,255,1.0)',
                 dashArray: '32.0,16.0',
@@ -188,21 +201,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane__1');
-        map.getPane('pane__1').style.zIndex = 401;
-        map.getPane('pane__1').style['mix-blend-mode'] = 'normal';
-        var layer__1 = new L.geoJson(json__1, {
+        map.createPane('pane_LY_YU_area_2');
+        map.getPane('pane_LY_YU_area_2').style.zIndex = 402;
+        map.getPane('pane_LY_YU_area_2').style['mix-blend-mode'] = 'normal';
+        var layer_LY_YU_area_2 = new L.geoJson(json_LY_YU_area_2, {
             attribution: '',
             interactive: true,
-            dataVar: 'json__1',
-            layerName: 'layer__1',
-            pane: 'pane__1',
-            onEachFeature: pop__1,
-            style: style__1_0,
+            dataVar: 'json_LY_YU_area_2',
+            layerName: 'layer_LY_YU_area_2',
+            pane: 'pane_LY_YU_area_2',
+            onEachFeature: pop_LY_YU_area_2,
+            style: style_LY_YU_area_2_0,
         });
-        bounds_group.addLayer(layer__1);
-        map.addLayer(layer__1);
-        function pop__2(feature, layer) {
+        bounds_group.addLayer(layer_LY_YU_area_2);
+        map.addLayer(layer_LY_YU_area_2);
+        function pop_LY_monitoring_area_3(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -234,9 +247,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style__2_0() {
+        function style_LY_monitoring_area_3_0() {
             return {
-                pane: 'pane__2',
+                pane: 'pane_LY_monitoring_area_3',
                 opacity: 1,
                 color: 'rgba(255,255,255,0.9019607843137255)',
                 dashArray: '6.0,3.0',
@@ -249,21 +262,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane__2');
-        map.getPane('pane__2').style.zIndex = 402;
-        map.getPane('pane__2').style['mix-blend-mode'] = 'normal';
-        var layer__2 = new L.geoJson(json__2, {
+        map.createPane('pane_LY_monitoring_area_3');
+        map.getPane('pane_LY_monitoring_area_3').style.zIndex = 403;
+        map.getPane('pane_LY_monitoring_area_3').style['mix-blend-mode'] = 'normal';
+        var layer_LY_monitoring_area_3 = new L.geoJson(json_LY_monitoring_area_3, {
             attribution: '',
             interactive: true,
-            dataVar: 'json__2',
-            layerName: 'layer__2',
-            pane: 'pane__2',
-            onEachFeature: pop__2,
-            style: style__2_0,
+            dataVar: 'json_LY_monitoring_area_3',
+            layerName: 'layer_LY_monitoring_area_3',
+            pane: 'pane_LY_monitoring_area_3',
+            onEachFeature: pop_LY_monitoring_area_3,
+            style: style_LY_monitoring_area_3_0,
         });
-        bounds_group.addLayer(layer__2);
-        map.addLayer(layer__2);
-        function pop__2605291_3(feature, layer) {
+        bounds_group.addLayer(layer_LY_monitoring_area_3);
+        map.addLayer(layer_LY_monitoring_area_3);
+        function pop_LY_misson_csv2605291_4(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -282,13 +295,7 @@
                         <td colspan="2">' + (feature.properties['게시자'] !== null ? autolinker.link(String(feature.properties['게시자']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <td colspan="2">' + (feature.properties['게시자번호'] !== null ? autolinker.link(String(feature.properties['게시자번호']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
                         <td colspan="2">' + (feature.properties['관찰일'] !== null ? autolinker.link(String(feature.properties['관찰일']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['등록일'] !== null ? autolinker.link(String(feature.properties['등록일']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
                         <th scope="row">생물이름</th>\
@@ -347,18 +354,6 @@
                     </tr>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['국명_종이하'] !== null ? autolinker.link(String(feature.properties['국명_종이하']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['추가정보'] !== null ? autolinker.link(String(feature.properties['추가정보']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['관찰위치_지번'] !== null ? autolinker.link(String(feature.properties['관찰위치_지번']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['관찰위치_도로명'] !== null ? autolinker.link(String(feature.properties['관찰위치_도로명']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['관찰위치_지번상세'] !== null ? autolinker.link(String(feature.properties['관찰위치_지번상세']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
                         <td colspan="2">' + (feature.properties['위도'] !== null ? autolinker.link(String(feature.properties['위도']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -444,9 +439,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style__2605291_3_0() {
+        function style_LY_misson_csv2605291_4_0() {
             return {
-                pane: 'pane__2605291_3',
+                pane: 'pane_LY_misson_csv2605291_4',
                 radius: 6.0,
                 opacity: 1,
                 color: 'rgba(255,255,255,1.0)',
@@ -460,32 +455,33 @@
                 interactive: true,
             }
         }
-        map.createPane('pane__2605291_3');
-        map.getPane('pane__2605291_3').style.zIndex = 403;
-        map.getPane('pane__2605291_3').style['mix-blend-mode'] = 'normal';
-        var layer__2605291_3 = new L.geoJson(json__2605291_3, {
+        map.createPane('pane_LY_misson_csv2605291_4');
+        map.getPane('pane_LY_misson_csv2605291_4').style.zIndex = 404;
+        map.getPane('pane_LY_misson_csv2605291_4').style['mix-blend-mode'] = 'normal';
+        var layer_LY_misson_csv2605291_4 = new L.geoJson(json_LY_misson_csv2605291_4, {
             attribution: '',
             interactive: true,
-            dataVar: 'json__2605291_3',
-            layerName: 'layer__2605291_3',
-            pane: 'pane__2605291_3',
-            onEachFeature: pop__2605291_3,
+            dataVar: 'json_LY_misson_csv2605291_4',
+            layerName: 'layer_LY_misson_csv2605291_4',
+            pane: 'pane_LY_misson_csv2605291_4',
+            onEachFeature: pop_LY_misson_csv2605291_4,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.circleMarker(latlng, style__2605291_3_0(feature));
+                return L.circleMarker(latlng, style_LY_misson_csv2605291_4_0(feature));
             },
         });
-        bounds_group.addLayer(layer__2605291_3);
-        map.addLayer(layer__2605291_3);
+        bounds_group.addLayer(layer_LY_misson_csv2605291_4);
+        map.addLayer(layer_LY_misson_csv2605291_4);
         var overlaysTree = [
-        {label: '<b>구글 위성</b>',  selectAllCheckbox: true, children: [
-            {label: '<img src="legend/_2605291_3.png" /> 도전학기 미션기록_260529-1', layer: layer__2605291_3},
-            {label: '<img src="legend/_2.png" /> 생유 조사구역', layer: layer__2},
-            {label: '<img src="legend/_1.png" /> 생유 영남대캠퍼스 둘레', layer: layer__1},
-            {label: "Google Hybrid", layer: layer_GoogleHybrid_0},]},]
+        {label: '<b>google_map</b>',  selectAllCheckbox: true, children: [
+            {label: '<img src="legend/LY_misson_csv2605291_4.png" /> LY_misson_csv(260529-1)', layer: layer_LY_misson_csv2605291_4},
+            {label: '<img src="legend/LY_monitoring_area_3.png" /> LY_monitoring_area', layer: layer_LY_monitoring_area_3},
+            {label: '<img src="legend/LY_YU_area_2.png" /> LY_YU_area', layer: layer_LY_YU_area_2},
+            {label: "Google Hybrid", layer: layer_GoogleHybrid_1},]},
+            {label: "OSM Standard", layer: layer_OSMStandard_0},]
         var lay = L.control.layers.tree(null, overlaysTree,{
             //namedToggle: true,
             //selectorBack: false,
@@ -548,27 +544,27 @@
         });       
         setBounds();
         var i = 0;
-        layer__2.eachLayer(function(layer) {
+        layer_LY_monitoring_area_3.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['이름'] !== null?String('<div style="color: #101010; font-size: 20pt; font-weight: bold; font-family: \'Pretendard\', sans-serif;">' + layer.feature.properties['이름']) + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__2'});
+            layer.bindTooltip((layer.feature.properties['이름'] !== null?String('<div style="color: #101010; font-size: 20pt; font-weight: bold; font-family: \'Pretendard\', sans-serif;">' + layer.feature.properties['이름']) + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_LY_monitoring_area_3'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
               addLabel(layer, i);
               i++;
         });
-        resetLabels([layer__2,layer__2605291_3]);
+        resetLabels([layer_LY_monitoring_area_3,layer_LY_misson_csv2605291_4]);
         map.on("zoomend", function(){
-            resetLabels([layer__2,layer__2605291_3]);
+            resetLabels([layer_LY_monitoring_area_3,layer_LY_misson_csv2605291_4]);
         });
         map.on("layeradd", function(){
-            resetLabels([layer__2,layer__2605291_3]);
+            resetLabels([layer_LY_monitoring_area_3,layer_LY_misson_csv2605291_4]);
         });
         map.on("layerremove", function(){
-            resetLabels([layer__2,layer__2605291_3]);
+            resetLabels([layer_LY_monitoring_area_3,layer_LY_misson_csv2605291_4]);
         });
         </script>        
     </body>
